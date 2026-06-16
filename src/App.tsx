@@ -13,7 +13,7 @@ import { AdminDashboard } from './components/AdminDashboard'
 import { BUSINESS } from './data/mockData'
 import { MessageCircle } from 'lucide-react'
 
-const isAdmin = typeof window !== 'undefined' && window.location.pathname === '/admin'
+const isAdmin = window.location.pathname.startsWith('/admin')
 
 function Footer() {
   return (
